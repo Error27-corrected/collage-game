@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>College Explorer</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+</head>
+<body>
+    <div class="terminal">
+        <div class="header">
+            <div class="buttons">
+                <span class="btn red"></span>
+                <span class="btn yellow"></span>
+                <span class="btn green"></span>
+            </div>
+            <div class="title">College Explorer</div>
+        </div>
+        <div id="story" class="story" aria-live="polite"></div>
+        <div id="options" class="options"></div>
+        <div class="footer">
+            <div class="achievements" id="achievements"></div>
+        </div>
+    </div>
+
+    <script src="{{ url_for('static', filename='main.js') }}"></script>
+</body>
+<noscript>
+    JavaScript is required to play this game.
+    <style>.terminal{display:none}</style>
+    <div style="padding:16px; font-family:system-ui, -apple-system, Segoe UI, Roboto, Arial;">
+        Please enable JavaScript and refresh the page.
+    </div>
+    </noscript>
+</html>
+
+

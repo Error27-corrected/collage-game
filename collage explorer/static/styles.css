@@ -1,0 +1,89 @@
+:root{
+  --bg:#0b0f10;
+  --panel:#0f1417;
+  --text:#e5f1f7;
+  --muted:#9ab3be;
+  --accent:#60d394;
+  --accent-2:#40c4ff;
+  --danger:#ff5252;
+  --warn:#ffd166;
+}
+*{ box-sizing:border-box }
+body{
+  margin:0;
+  background:radial-gradient(1200px 800px at 10% 10%, #10161a, #070a0c) fixed;
+  min-height:100vh;
+  display:grid;
+  place-items:center;
+  color:var(--text);
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+}
+.terminal{
+  width:min(920px, 94vw);
+  min-height:60vh;
+  background:var(--panel);
+  border:1px solid #192227;
+  border-radius:12px;
+  box-shadow:0 10px 40px rgba(0,0,0,.45), inset 0 0 0 1px rgba(255,255,255,.03);
+  overflow:hidden;
+}
+.header{
+  display:flex;
+  align-items:center;
+  gap:12px;
+  padding:10px 14px;
+  background:linear-gradient(#141b20, #12171b);
+  border-bottom:1px solid #1c262c;
+}
+.buttons{ display:flex; gap:8px }
+.btn{ width:12px; height:12px; border-radius:50% ; display:inline-block }
+.btn.red{ background:var(--danger) }
+.btn.yellow{ background:var(--warn) }
+.btn.green{ background:var(--accent) }
+.title{ color:var(--muted); letter-spacing:.6px; font-size:14px }
+.story{
+  padding:18px 18px 4px;
+  line-height:1.6;
+  min-height:12ch;
+}
+.options{
+  display:flex; flex-direction:column; gap:8px;
+  padding:10px 18px 22px;
+}
+.choice{
+  background:#10181c;
+  color:var(--text);
+  border:1px solid #1a2630;
+  padding:12px 14px;
+  border-radius:10px;
+  cursor:pointer;
+  text-align:left;
+  transition:.15s ease;
+}
+.choice:hover{ border-color:#2a3b47; transform:translateY(-1px) }
+.choice:active{ transform:translateY(0) }
+.footer{
+  border-top:1px dashed #1c2a33; padding:10px 14px; color:var(--muted);
+}
+.achievements{ display:flex; flex-wrap:wrap; gap:8px }
+.badge{
+  background:linear-gradient(135deg, rgba(96,211,148,.2), rgba(64,196,255,.2));
+  border:1px solid rgba(96,211,148,.35);
+  padding:6px 10px; border-radius:999px; font-size:12px; color:#c6f7e2
+}
+.ending{
+  border-left:3px solid var(--accent);
+  background:#0e1519;
+  padding:12px 14px; margin:14px 18px; border-radius:8px;
+}
+.actions{ display:flex; gap:10px; padding:0 18px 18px }
+.btn-action{
+  background:var(--accent-2);
+  color:#061018; border:none; border-radius:8px; padding:10px 14px; cursor:pointer; font-weight:600
+}
+@media (max-width:600px){
+  .terminal{ min-height:70vh }
+  .story{ padding:14px 14px 2px }
+  .options{ padding:8px 14px 18px }
+}
+
